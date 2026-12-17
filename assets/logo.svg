@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1339">
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#0a0a05"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="#f5ff00" stroke-width="4"/>
+<g transform="rotate(-4 120 105)">
+<rect x="42" y="38" width="156" height="118" rx="6" fill="#f5ff00"/>
+<rect x="88" y="26" width="64" height="18" rx="2" fill="#fef9c3" opacity="0.75"/>
+<text x="120" y="92" text-anchor="middle" font-family="monospace" font-size="34" font-weight="900" fill="#111100">POEM</text>
+<text x="120" y="128" text-anchor="middle" font-family="monospace" font-size="19" font-weight="700" fill="#111100">ON THE WALL</text>
+</g>
+<text x="120" y="205" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#f5ff00">ARA 1339</text>
+</svg>
